@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.DS_Store
+results/suite12/*/
+results/hard51_subset/*/
+work/

@@ -1,0 +1,1 @@
+{"task_id": "fe_datagrid", "domain": "frontend", "kind": "agentic", "passed": false, "tests_passed": 0, "tests_total": 6, "grade_rc": 1, "wall_s": 281.42, "turns": 7, "med_ttft_s": 0.402, "prompt_tokens": 23425, "completion_tokens": 16870, "cached_tokens": 15646, "errors": 0, "arm": "arm_c_v6h_direct"}
